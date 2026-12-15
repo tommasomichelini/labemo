@@ -1,3 +1,5 @@
+#bozza inziale
+
 def current_fit(x, m, q):
     return m*x + q
 
